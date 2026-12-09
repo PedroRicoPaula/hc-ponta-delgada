@@ -157,6 +157,7 @@ const TORNEIO_MANUEL_FRANCISCO = 'Torneio Manuel Francisco';
 const CAMPEONATO_SAO_MIGUEL = 'Campeonato de São Miguel';
 const TACA_APSM = 'Taça APSM';
 const TORNEIO_ENCERRAMENTO = 'Torneio de Encerramento';
+const CAMPEONATO_REGIONAL = 'Campeonato Regional';
 const ENCONTROS_MINI = 'Encontros de Mini Hóquei';
 
 /**
@@ -196,11 +197,17 @@ export const games: Game[] = [
   { id: "abertura-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "19/10/2026", time: "20:30", location: PAV.ribeiraGrande, competition: TORNEIO_ABERTURA_SEN, result: { home: 0, away: 22 } },
   { id: "abertura-sen-caldeiras-casa", opponent: "Caldeiras HC", isHome: true, date: "16/11/2026", time: "20:30", location: PAVILHAO_PDL, competition: TORNEIO_ABERTURA_SEN, youtubeUrl: YOUTUBE_LIVE_URL, result: { home: 6, away: 2 } },
   { id: "mf-sen-caldeiras-casa", opponent: "Caldeiras HC", isHome: true, date: "14/12/2026", time: "20:30", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO, youtubeUrl: YOUTUBE_LIVE_URL },
-  { id: "mf-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "11/01/2027", time: "20:30", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO },
+  { id: "mf-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "17/12/2026", time: "20:30", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "csm-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "25/01/2027", time: "20:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-sen-caldeiras-casa", opponent: "Caldeiras HC", isHome: true, date: "22/02/2027", time: "20:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL, youtubeUrl: YOUTUBE_LIVE_URL },
   { id: "taca-sen-caldeiras-casa", opponent: "Caldeiras HC", isHome: true, date: "22/03/2027", time: "20:30", location: PAVILHAO_PDL, competition: TACA_APSM, youtubeUrl: YOUTUBE_LIVE_URL },
   { id: "taca-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "26/04/2027", time: "20:30", location: PAV.ribeiraGrande, competition: TACA_APSM },
+  { id: "enc-sen-caldeiras-fora", opponent: "Caldeiras HC", isHome: false, date: "31/05/2027", time: "20:30", location: PAV.ribeiraGrande, competition: TORNEIO_ENCERRAMENTO },
+  { id: "enc-sen-caldeiras-casa", opponent: "Caldeiras HC", isHome: true, date: "07/06/2027", time: "20:30", location: PAVILHAO_PDL, competition: TORNEIO_ENCERRAMENTO, youtubeUrl: YOUTUBE_LIVE_URL },
+  { id: "cr-sen-1", opponent: "Candelária SC \"B\"", isHome: false, date: "17/06/2027", time: "19:00", location: PAVILHAO_PDL, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-sen-2", opponent: "Candelária SC \"B\"", isHome: true, date: "19/06/2027", time: "10:00", location: PAVILHAO_PDL, competition: CAMPEONATO_REGIONAL, youtubeUrl: YOUTUBE_LIVE_URL },
+  { id: "cr-sen-3", opponent: "Caldeiras HC", isHome: true, date: "19/06/2027", time: "18:00", location: PAVILHAO_PDL, competition: CAMPEONATO_REGIONAL, youtubeUrl: YOUTUBE_LIVE_URL },
+  { id: "cr-sen-4", opponent: "Caldeiras HC", isHome: false, date: "20/06/2027", time: "10:00", location: PAVILHAO_PDL, competition: CAMPEONATO_REGIONAL },
   { id: "jornada-1", jornada: 1, opponent: "HC Vasco da Gama/J.Ascenção", isHome: true, date: "24/10/2026", time: "15:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL, result: { home: 5, away: 4 } },
   { id: "jornada-2", jornada: 2, opponent: "CD Boliqueime", isHome: false, date: "31/10/2026", time: "19:00", location: PAV.boliqueime, competition: COMPETITION, result: { home: 3, away: 3 } },
   { id: "jornada-3", jornada: 3, opponent: "HC Sintra / Planta Livre", isHome: true, date: "07/11/2026", time: "16:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL, result: { home: 4, away: 5 } },
@@ -239,27 +246,28 @@ export const games: Game[] = [
   { id: "esc-caldeiras-3", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "08/11/2026", time: "09:30", location: PAV.ribeiraGrande, competition: TORNEIO_ABERTURA_ESC },
   { id: "esc-caldeiras-4", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "21/11/2026", time: "14:30", location: PAVILHAO_PDL, competition: TORNEIO_ABERTURA_ESC },
 
-  { id: "ab-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: false, date: "18/10/2026", time: "09:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_ABERTURA_SUB13, result: { home: 5, away: 4 } },
+  { id: "ab-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: false, date: "18/10/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_ABERTURA_SUB13, result: { home: 5, away: 4 } },
   { id: "ab-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: true, date: "24/10/2026", time: "18:00", location: PAVILHAO_PDL, competition: TORNEIO_ABERTURA_SUB13, result: { home: 4, away: 4 } },
 
   { id: "ab-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "25/10/2026", time: "11:00", location: PAVILHAO_PDL, competition: TORNEIO_ABERTURA_SUB17, result: { home: 3, away: 3 } },
   { id: "ab-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "01/11/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_ABERTURA_SUB17, result: { home: 4, away: 1 } },
   { id: "ab-u17-3", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "28/11/2026", time: "14:30", location: PAVILHAO_PDL, competition: TORNEIO_ABERTURA_SUB17, result: { home: 5, away: 2 } },
 
-  { id: "mf-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "06/12/2026", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
-  { id: "mf-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "10/01/2027", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO },
-  { id: "mf-u11-3", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "24/01/2027", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
+  { id: "mf-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "16/01/2027", time: "14:30", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
+  { id: "mf-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Marítimo SC", isHome: false, date: "13/02/2027", time: "14:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO },
+  { id: "mf-u11-3", category: "formacao", escalao: "Sub 11", opponent: "Marítimo SC", isHome: true, date: "24/01/2027", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "mf-u11-4", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "07/02/2027", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "mf-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: true, date: "15/11/2026", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 4, away: 6 } },
   { id: "mf-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: false, date: "29/11/2026", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 5, away: 3 } },
-  { id: "mf-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "06/12/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 0, away: 2 } },
+  { id: "mf-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "06/12/2026", time: "14:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 0, away: 2 } },
   { id: "mf-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "10/01/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "mf-u17-3", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "31/01/2027", time: "11:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
 
-  { id: "csm-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "28/02/2027", time: "09:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_SAO_MIGUEL },
-  { id: "csm-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "14/03/2027", time: "09:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
+  { id: "csm-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "21/02/2027", time: "10:00", location: PAV.ribeiraGrande, competition: CAMPEONATO_SAO_MIGUEL },
+  { id: "csm-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "07/03/2027", time: "09:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u11-3", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "11/04/2027", time: "09:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_SAO_MIGUEL },
-  { id: "csm-u11-4", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "25/04/2027", time: "09:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
+  { id: "csm-u11-4", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "25/04/2027", time: "10:00", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
+  { id: "csm-u11-5", category: "formacao", escalao: "Sub 11", opponent: "Marítimo SC", isHome: false, date: "18/04/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: false, date: "13/12/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: true, date: "17/01/2027", time: "10:00", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u13-3", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: false, date: "23/01/2027", time: "14:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_SAO_MIGUEL },
@@ -267,16 +275,31 @@ export const games: Game[] = [
   { id: "csm-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "07/02/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "21/02/2027", time: "10:00", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
   { id: "csm-u17-3", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "28/02/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_SAO_MIGUEL },
-  { id: "csm-u17-4", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "07/03/2027", time: "11:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
+  { id: "csm-u17-4", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "07/03/2027", time: "17:30", location: PAVILHAO_PDL, competition: CAMPEONATO_SAO_MIGUEL },
+
+  // Campeonato Regional — Sub 13 no Carlos Silveira, Sub 17 na Ribeira Grande.
+  { id: "cr-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Candelária SC", isHome: false, date: "25/02/2027", time: "19:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: true, date: "26/02/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u13-3", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: true, date: "26/02/2027", time: "18:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u13-4", category: "formacao", escalao: "Sub 13", opponent: "Candelária SC", isHome: true, date: "27/02/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u13-5", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: false, date: "27/02/2027", time: "18:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u13-6", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: false, date: "28/02/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Caldeiras HC", isHome: true, date: "08/04/2027", time: "18:00", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "09/04/2027", time: "10:00", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-3", category: "formacao", escalao: "Sub 17", opponent: "Candelária SC", isHome: false, date: "09/04/2027", time: "19:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-4", category: "formacao", escalao: "Sub 17", opponent: "Caldeiras HC", isHome: false, date: "10/04/2027", time: "11:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-5", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "10/04/2027", time: "18:00", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
+  { id: "cr-u17-6", category: "formacao", escalao: "Sub 17", opponent: "Candelária SC", isHome: true, date: "11/04/2027", time: "11:30", location: PAV.ribeiraGrande, competition: CAMPEONATO_REGIONAL },
 
   { id: "taca-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "09/05/2027", time: "09:30", location: PAVILHAO_PDL, competition: TACA_APSM },
   { id: "taca-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "23/05/2027", time: "09:30", location: PAV.ribeiraGrande, competition: TACA_APSM },
   { id: "taca-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: true, date: "17/04/2027", time: "16:00", location: PAVILHAO_PDL, competition: TACA_APSM },
   { id: "taca-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: false, date: "24/04/2027", time: "18:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: TACA_APSM },
   { id: "taca-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "25/04/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TACA_APSM },
-  { id: "taca-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "09/05/2027", time: "11:30", location: PAVILHAO_PDL, competition: TACA_APSM },
+  { id: "taca-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "09/05/2027", time: "11:00", location: PAVILHAO_PDL, competition: TACA_APSM },
 
   { id: "enc-u11-1", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: true, date: "06/06/2027", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_ENCERRAMENTO },
+  { id: "enc-u11-3", category: "formacao", escalao: "Sub 11", opponent: "Marítimo SC", isHome: false, date: "29/05/2027", time: "14:30", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_ENCERRAMENTO },
   { id: "enc-u11-2", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "20/06/2027", time: "11:00", location: PAV.ribeiraGrande, competition: TORNEIO_ENCERRAMENTO },
   { id: "enc-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: false, date: "16/05/2027", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_ENCERRAMENTO },
   { id: "enc-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: true, date: "30/05/2027", time: "09:30", location: PAVILHAO_PDL, competition: TORNEIO_ENCERRAMENTO },
