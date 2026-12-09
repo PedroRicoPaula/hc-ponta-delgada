@@ -206,7 +206,7 @@ export const games: Game[] = [
   { id: "jornada-3", jornada: 3, opponent: "HC Sintra / Planta Livre", isHome: true, date: "07/11/2026", time: "16:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL, result: { home: 4, away: 5 } },
   { id: "jornada-4", jornada: 4, opponent: "AE Física D \"B\"", isHome: false, date: "14/11/2026", time: "15:00", location: PAV.aeFisica, competition: COMPETITION, result: { home: 5, away: 7 } },
   { id: "jornada-5", jornada: 5, opponent: "CD Paço de Arcos \"B\"", isHome: false, date: "22/11/2026", time: "16:00", location: PAV.pacoArcos, competition: COMPETITION, result: { home: 7, away: 1 } },
-  { id: "jornada-6", jornada: 6, opponent: "A Stuart HC Massamá", isHome: true, date: "05/12/2026", time: "15:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL },
+  { id: "jornada-6", jornada: 6, opponent: "A Stuart HC Massamá", isHome: true, date: "05/12/2026", time: "15:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL, result: { home: 1, away: 3 } },
   { id: "jornada-7", jornada: 7, opponent: "GD Sesimbra", isHome: false, date: "08/12/2026", time: "16:00", location: PAV.sesimbra, competition: COMPETITION, result: { home: 5, away: 0 } },
   { id: "jornada-8", jornada: 8, opponent: "GDS Cascais", isHome: true, date: "12/12/2026", time: "16:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL },
   { id: "jornada-9", jornada: 9, opponent: "J. Azeitonense", isHome: false, date: "09/01/2027", time: "16:00", location: PAV.azeitonense, competition: COMPETITION },
@@ -252,7 +252,7 @@ export const games: Game[] = [
   { id: "mf-u11-4", category: "formacao", escalao: "Sub 11", opponent: "Caldeiras HC", isHome: false, date: "07/02/2027", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "mf-u13-1", category: "formacao", escalao: "Sub 13", opponent: "Marítimo SC", isHome: true, date: "15/11/2026", time: "10:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 4, away: 6 } },
   { id: "mf-u13-2", category: "formacao", escalao: "Sub 13", opponent: "Caldeiras HC", isHome: false, date: "29/11/2026", time: "10:00", location: PAV.ribeiraGrande, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 5, away: 3 } },
-  { id: "mf-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "06/12/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO },
+  { id: "mf-u17-1", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "06/12/2026", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO, result: { home: 0, away: 2 } },
   { id: "mf-u17-2", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: false, date: "10/01/2027", time: "10:00", location: PAVILHAO_CARLOS_SILVEIRA, competition: TORNEIO_MANUEL_FRANCISCO },
   { id: "mf-u17-3", category: "formacao", escalao: "Sub 17", opponent: "Marítimo SC", isHome: true, date: "31/01/2027", time: "11:00", location: PAVILHAO_PDL, competition: TORNEIO_MANUEL_FRANCISCO },
 
