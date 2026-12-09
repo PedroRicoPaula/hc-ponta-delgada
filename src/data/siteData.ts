@@ -207,7 +207,7 @@ export const games: Game[] = [
   { id: "jornada-4", jornada: 4, opponent: "AE Física D \"B\"", isHome: false, date: "14/11/2026", time: "15:00", location: PAV.aeFisica, competition: COMPETITION, result: { home: 5, away: 7 } },
   { id: "jornada-5", jornada: 5, opponent: "CD Paço de Arcos \"B\"", isHome: false, date: "22/11/2026", time: "16:00", location: PAV.pacoArcos, competition: COMPETITION, result: { home: 7, away: 1 } },
   { id: "jornada-6", jornada: 6, opponent: "A Stuart HC Massamá", isHome: true, date: "05/12/2026", time: "15:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL },
-  { id: "jornada-7", jornada: 7, opponent: "GD Sesimbra", isHome: false, date: "08/12/2026", time: "16:00", location: PAV.sesimbra, competition: COMPETITION },
+  { id: "jornada-7", jornada: 7, opponent: "GD Sesimbra", isHome: false, date: "08/12/2026", time: "16:00", location: PAV.sesimbra, competition: COMPETITION, result: { home: 5, away: 0 } },
   { id: "jornada-8", jornada: 8, opponent: "GDS Cascais", isHome: true, date: "12/12/2026", time: "16:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL },
   { id: "jornada-9", jornada: 9, opponent: "J. Azeitonense", isHome: false, date: "09/01/2027", time: "16:00", location: PAV.azeitonense, competition: COMPETITION },
   { id: "jornada-10", jornada: 10, opponent: "UD Vilafranquense", isHome: true, date: "24/01/2027", time: "16:00", location: PAVILHAO_PDL, competition: COMPETITION, youtubeUrl: YOUTUBE_LIVE_URL },
